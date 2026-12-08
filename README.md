@@ -1,4 +1,4 @@
-# Job Feed API
+# Job Feed Starter
 
 A small Python job search API built using FastAPI. It loads fictional job listings from `data/jobs.json` and supports filtering by city, job title, and fresher eligibility.
 
