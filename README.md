@@ -17,13 +17,17 @@ A small Python job search API built using FastAPI. It loads fictional job listin
 Create and activate a virtual environment:
 
 ```bash
-python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+
+# macOS/Linux
+source .venv/bin/activate
 ```
 
 Install dependencies:
 
 ```bash
-python -m pip install pytest fastapi uvicorn
+python -m pip install -r requirements.txt
 ```
 
 ## Run Tests
@@ -73,14 +77,17 @@ Returns matching job listings as JSON, sorted by newest posting date.
 ```text
 job-feed-starter/
 ├── app.py
+├── requirements.txt
+├── .gitignore
+├── ISSUE.md
+├── NOTES.md
+├── README.md
 ├── jobfeed/
 │   ├── __init__.py
 │   └── feed.py
 ├── data/
 │   └── jobs.json
-├── tests/
-│   ├── test_feed.py
-│   └── test_search.py
-├── NOTES.md
-└── README.md
+└── tests/
+    ├── test_feed.py
+    └── test_search.py
 ```
